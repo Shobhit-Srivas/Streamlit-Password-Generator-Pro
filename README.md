@@ -101,7 +101,7 @@ Streamlit-Password-Generator-Pro/
 ## Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/Streamlit-Password-Generator-Pro.git
+git clone https://github.com/Shobhit-Srivas/Streamlit-Password-Generator-Pro.git
 ```
 
 ## Step 2: Move into Project Folder
