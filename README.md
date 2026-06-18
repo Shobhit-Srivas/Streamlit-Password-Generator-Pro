@@ -91,7 +91,6 @@ Streamlit-Password-Generator-Pro/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── screenshots/
 ```
 
 ---
